@@ -2,6 +2,14 @@
 
 This plugin connects Claude to the hosted Xelta MCP server at `https://mcp.xelta.ai/mcp`. It lets Claude create images, video, music, voice, ads, reels, comics and websites with Xelta's creative tools, and check your Xelta credit balance.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install xelta --marketplace matchbest-group/xelta-claude-plugin
+```
+
 ## What it runs
 
 Nothing runs on your machine. The plugin contains only a manifest and a remote MCP connection over HTTPS. It installs no packages, runs no scripts or hooks, and changes no Claude or system settings.

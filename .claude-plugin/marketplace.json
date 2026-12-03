@@ -1,0 +1,12 @@
+{
+  "name": "xelta",
+  "description": "Xelta creative tools for Claude: images, video, music, ads, reels and websites.",
+  "owner": { "name": "Matchbest Group", "url": "https://www.xelta.ai" },
+  "plugins": [
+    {
+      "name": "xelta",
+      "source": "./",
+      "description": "Generate images, video, music, ads, reels and websites from Claude using the hosted Xelta MCP server."
+    }
+  ]
+}
