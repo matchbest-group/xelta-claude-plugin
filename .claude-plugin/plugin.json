@@ -7,5 +7,6 @@
   "description": "Generate images, video, music, ads, reels and websites from Claude using the hosted Xelta MCP server.",
   "author": { "name": "Matchbest Group", "url": "https://www.xelta.ai" },
   "homepage": "https://github.com/matchbest-group/xelta-claude-plugin",
+  "privacyPolicyUrl": "https://xelta.ai/privacy-policy",
   "repository": "https://github.com/matchbest-group/xelta-claude-plugin"
 }

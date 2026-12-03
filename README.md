@@ -17,6 +17,13 @@ You sign in to your Xelta account through OAuth in the browser. No API key or to
 - The server stores your OAuth session so you stay signed in. It does not read files from your computer when used through this hosted connection; local file paths are refused.
 - Tools that spend credits show a quote or ask first. Generated files are returned as links.
 
+## Privacy
+
+How Xelta keeps and uses your data is described in the [privacy policy](https://xelta.ai/privacy-policy). The [terms of service](https://xelta.ai/terms-conditions) and [refund policy](https://xelta.ai/refund-policy) are on the same site.
+
 ## Support
 
-Issues and source: https://github.com/matchbest-group/xelta-claude-plugin
+- Email: [support@xelta.ai](mailto:support@xelta.ai)
+- Contact form: https://xelta.ai/contact
+- Help: https://xelta.ai/support and https://xelta.ai/faqs
+- Issues and source: https://github.com/matchbest-group/xelta-claude-plugin
