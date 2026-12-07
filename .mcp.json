@@ -2,7 +2,7 @@
   "mcpServers": {
     "xelta": {
       "type": "http",
-      "url": "https://mcp.xelta.ai/mcp"
+      "url": "https://claude-mcp.xelta.ai/mcp"
     }
   }
 }

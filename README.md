@@ -1,6 +1,14 @@
-# Xelta plugin for Claude
+# Xelta Video Tools for Claude
 
-This plugin connects Claude to the hosted Xelta MCP server at `https://mcp.xelta.ai/mcp`. It lets Claude create images, video, music, voice, ads, reels, comics and websites with Xelta's creative tools, and check your Xelta credit balance.
+This plugin connects Claude to the hosted Xelta server at `https://claude-mcp.xelta.ai/mcp`. It joins your own videos into one and checks your Xelta account and credit balance.
+
+## What you can ask
+
+- "Join these two videos into one."
+- "What is my Xelta credit balance?"
+- "Is my Xelta account connected?"
+
+To add a video from your device, Claude gives you a one-time upload link. MP4, MOV and WEBM are accepted, up to 100 MB each.
 
 ## Install
 
@@ -20,10 +28,9 @@ You sign in to your Xelta account through OAuth in the browser. No API key or to
 
 ## What is sent, and where
 
-- Your prompts, parameters, and any image or video URLs you give a tool are sent to `mcp.xelta.ai`, which forwards them to Xelta's generation services on `*.xelta.ai` subdomains (for example `api.xelta.ai`, `pmt.xelta.ai`, `music.xelta.ai`, `motionshift.xelta.ai`).
-- Images you upload through the upload panel are sent to Xelta for processing.
-- The server stores your OAuth session so you stay signed in. It does not read files from your computer when used through this hosted connection; local file paths are refused.
-- Tools that spend credits show a quote or ask first. Generated files are returned as links.
+- Videos you upload through the one-time link, and video URLs you give for joining, are sent to `claude-mcp.xelta.ai` and Xelta's services for upload and joining.
+- Balance and connection checks use your signed-in Xelta account.
+- The server stores your OAuth session so you stay signed in. It does not read files from your computer.
 
 ## Privacy
 

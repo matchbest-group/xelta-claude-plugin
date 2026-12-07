@@ -1,10 +1,10 @@
 {
   "name": "xelta",
-  "displayName": "Xelta",
-  "version": "1.0.0",
+  "displayName": "Xelta Video Tools",
+  "version": "1.0.1",
   "license": "SEE LICENSE IN LICENSE",
   "icon": ".claude-plugin/icon.png",
-  "description": "Generate images, video, music, ads, reels and websites from Claude using the hosted Xelta MCP server.",
+  "description": "Join your own videos into one and check your Xelta account and credit balance.",
   "author": { "name": "Matchbest Group", "url": "https://www.xelta.ai" },
   "homepage": "https://github.com/matchbest-group/xelta-claude-plugin",
   "privacyPolicyUrl": "https://xelta.ai/privacy-policy",
