@@ -1,11 +1,21 @@
-# Xelta Account for Claude
+# Xelta Video Tools for Claude
 
-This plugin connects Claude to the hosted Xelta server at `https://claude-mcp.xelta.ai/mcp`. It checks your Xelta account connection and credit balance.
+This plugin connects Claude to the hosted Xelta server at `https://claude-mcp.xelta.ai/mcp`. It joins your own videos into one and checks your Xelta account and credit balance.
 
 ## What you can ask
 
+- "Join these two videos into one."
 - "What is my Xelta credit balance?"
 - "Is my Xelta account connected?"
+
+To add a video from your device, Claude gives you a one-time upload link. MP4, MOV and WEBM are accepted, up to 100 MB each.
+
+## How joining works
+
+- 2 to 5 videos, played in the order you give.
+- The result is a 1920x1080 (landscape, 30 fps) MP4. Vertical videos get black bars on the sides.
+- There are no transitions or other editing options.
+- Joining is free. Rendering takes about 2.3 seconds per second of video.
 
 ## Requirements
 
@@ -21,7 +31,7 @@ In Claude Code:
 
 ## What it runs
 
-Nothing runs on your machine. The plugin contains only a manifest and a remote MCP connection over HTTPS. It installs no packages, runs no scripts or hooks, and changes no Claude or system settings.
+Nothing runs on your machine. The plugin contains only a manifest, one instruction file (the `join-videos` skill) and a remote MCP connection over HTTPS. It installs no packages, runs no scripts or hooks, and changes no Claude or system settings.
 
 ## Sign-in
 
@@ -29,7 +39,7 @@ Claude connects to the server with OAuth. In your browser you sign in to Xelta o
 
 ## What is sent, and where
 
-- Requests to check your connection or balance are sent to `claude-mcp.xelta.ai`.
+- Videos you upload through the one-time link, and video URLs you give for joining, are sent to `claude-mcp.xelta.ai` and Xelta's services for upload and joining.
 - Balance and connection checks use your signed-in Xelta account.
 - The server stores your OAuth session so you stay signed in. It does not read files from your computer.
 
