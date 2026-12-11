@@ -1,4 +1,4 @@
-# Xelta Video Tools for Claude
+# Xelta AI for Claude
 
 This plugin connects Claude to the hosted Xelta server at `https://claude-mcp.xelta.ai/mcp`. It joins your own videos into one and checks your Xelta account and credit balance.
 
