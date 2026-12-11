@@ -1,7 +1,7 @@
 {
   "name": "xelta",
   "displayName": "Xelta Video Tools",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": "SEE LICENSE IN LICENSE",
   "icon": ".claude-plugin/icon.png",
   "description": "Join your own videos into one and check your Xelta account and credit balance.",
