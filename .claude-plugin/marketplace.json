@@ -1,12 +1,12 @@
 {
   "name": "xelta",
-  "description": "Xelta account and video utilities for Claude.",
+  "description": "Xelta account information for Claude.",
   "owner": { "name": "Matchbest Group", "url": "https://www.xelta.ai" },
   "plugins": [
     {
       "name": "xelta",
       "source": "./",
-      "description": "Join your own videos into one and check your Xelta account and credit balance."
+      "description": "Check your Xelta account connection and credit balance."
     }
   ]
 }
