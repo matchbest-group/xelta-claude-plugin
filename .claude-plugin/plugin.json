@@ -1,11 +1,11 @@
 {
   "name": "xelta",
   "displayName": "Xelta AI",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "license": "SEE LICENSE IN LICENSE",
   "icon": "./icon.png",
   "description": "Join your own videos into one and check your Xelta account and credit balance.",
-  "author": { "name": "Matchbest Group", "url": "https://www.xelta.ai" },
+  "author": { "name": "Xelta AI", "url": "https://www.xelta.ai" },
   "homepage": "https://github.com/matchbest-group/xelta-claude-plugin",
   "privacyPolicyUrl": "https://xelta.ai/privacy-policy",
   "repository": "https://github.com/matchbest-group/xelta-claude-plugin"
