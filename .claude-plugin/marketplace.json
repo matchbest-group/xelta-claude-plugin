@@ -1,7 +1,7 @@
 {
   "name": "xelta",
   "description": "Xelta account and video utilities for Claude.",
-  "owner": { "name": "Matchbest Group", "url": "https://www.xelta.ai" },
+  "owner": { "name": "Xelta AI", "url": "https://www.xelta.ai" },
   "plugins": [
     {
       "name": "xelta",
