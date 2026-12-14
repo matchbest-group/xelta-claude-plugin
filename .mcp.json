@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "xelta": {
+    "Xelta AI": {
       "type": "http",
       "url": "https://claude-mcp.xelta.ai/mcp"
     }
